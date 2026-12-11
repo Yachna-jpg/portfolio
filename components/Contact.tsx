@@ -1,0 +1,7 @@
+import type { CSSProperties } from "react";
+import BrandImage from "./BrandImage";
+import { VideoGallery, ShowreelButton } from "./VideoGallery";
+
+export default function Contact() { return (
+<section className={"contact"} id={"contact"}><div className={"eyebrow"} style={{"color": "#343a25"} as CSSProperties}>{"06 / Get in touch"}</div><h2>{"Let's make"}<br />{"something move."}</h2><p>{"Open to internships, freelance projects and collaborations in software development, AI integration, creative media, education and digital marketing."}</p><div className={"actions"}><a className={"btn"} href={"mailto:yachnagupta04@gmail.com"}><BrandImage alt={""} className={"inline-brand"} loading={"lazy"} src={"https://www.google.com/s2/favicons?domain=gmail.com&sz=64"} />{"yachnagupta04@gmail.com ↗"}</a><a className={"btn"} href={"tel:+916289356522"}><svg aria-hidden={"true"} className={"concept-mark"} fill={"none"} stroke={"currentColor"} strokeLinecap={"round"} strokeLinejoin={"round"} strokeWidth={"1.6"} viewBox={"0 0 24 24"}><path d={"M5 3h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C8 19 5 16 3 7c-1-2 0-4 2-4z"}></path></svg>{"Call +91 6289356522"}</a><a className={"btn"} href={"https://wa.me/916289356522"} rel={"noopener noreferrer"} target={"_blank"}><BrandImage alt={""} className={"inline-brand"} loading={"lazy"} src={"https://www.google.com/s2/favicons?domain=whatsapp.com&sz=64"} />{"WhatsApp ↗"}</a></div></section>
+); }
